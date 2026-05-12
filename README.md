@@ -220,4 +220,4 @@ MCA | Machine Learning Enthusiast | Data Science Learner
 
 ## ⭐ Support
 
-If you found this useful, please **star this repository** ⭐
+If you found this useful, please give **star this repository** ⭐
